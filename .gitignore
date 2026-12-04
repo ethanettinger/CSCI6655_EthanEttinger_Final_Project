@@ -16,3 +16,25 @@ Icon
 .Trashes
 .VolumeIcon.icns
 .com.apple.timemachine.donotpresent
+
+### Node
+# Dependencies
+node_modules/
+
+# Environment variables / credentials
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Logs
+npm-debug.log*
+*.log
+
+### Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
