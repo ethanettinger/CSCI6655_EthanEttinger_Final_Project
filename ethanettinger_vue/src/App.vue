@@ -34,8 +34,7 @@
 import SearchBar from './components/SearchBar.vue';
 import PlayerList from './components/PlayerList.vue';
 
-// Address of the deployed Express API (no slash at the end)
-const API_URL = 'http://localhost:3000';
+const API_URL = 'https://statcasthub-api.onrender.com';
 
 export default {
   name: 'App',
