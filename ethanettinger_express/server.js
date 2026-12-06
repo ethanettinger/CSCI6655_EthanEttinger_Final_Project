@@ -64,6 +64,20 @@ app.get('/api/players/:id', async (req, res) => {
   }
 });
 
+//Updates a player (used by the watchlist button)
+app.put('/api/players/:id', async (req, res) => {
+  try {
+    const player = await Player.findByIdAndUpdate(req.params.id, pick(req.body), {
+      new: true,
+      runValidators: true,
+    });
+    if (!player) return res.status(404).json({ error: 'Player not found' });
+    res.json(player);
+  } catch (err) {
+    res.status(400).json({ error: err.message });
+  }
+});
+
 mongoose
     .connect(process.env.MONGODB_URI)
     .then(() =>{
